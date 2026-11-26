@@ -9,13 +9,16 @@ An STR-500 DIY Kit comes with the following:
 - PCB with all components soldered
 - Button covers of all the buttons
 - Little jumper connectors on the footswitch Molex header
-- A separate cable with sockets connected to a 6-pin connector, for use on the footswitch Molex header if you want
 - Hardware for attaching to an enclosure: 2 standoffs, 2 little screws, threaded nuts for the toggle switches and sockets
 - Audio sockets with Molex connectors
 - Power socket with Molex connector
 - 5 pin JST PH cable for use with a second generation Gametrak
-- Power supply (if you ordered one)
-- Daisy Seed microcontroller (if you ordered one)
+
+
+### Optional extras
+- A separate cable with sockets connected to a 6-pin connector, for use on the footswitch Molex header if you want
+- Power supply
+- Daisy Seed microcontroller pre-flashed with STR-500 code
 
 ![STR-500 Kit](pictures/STR500_kit_3.jpg)
 
@@ -33,10 +36,9 @@ If you are planning on using a first generation Gametrak, or some other analog i
 
 
 ## Footswitch 
-When I send you the Kit I will attach two little jumper pins on the Footswitch header on the PCB. This enables the STR-500 play and record buttons to work without the footswitch sockets attached, which makes it easier to get up and running. These jumper pins must stay on the header pins unless you replace them with the sockets. More information about this is available on the [Build Notes](Build_Notes.md). 
+When I send you the Kit I will attach two little jumper pins on the Footswitch header on the PCB. This enables the STR-500 play and record buttons to work without the footswitch sockets attached, which makes it easier to get up and running. These jumper pins must stay on the header pins unless you replace them with the sockets or something else that bridges them. More information about this is available on the [Build Notes](Build_Notes.md). 
 
 ![Footswitch bypass pins in place](pictures/STR500_1.2_footswitch_bypass.jpg)
-
 
 To-do: a tutorial on making a footswitch or other external control
 
